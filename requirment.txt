@@ -1,1 +1,5 @@
 
+REQUIREMENTS:
+fastapi==0.115.1
+uvicorn==0.24.1
+pydantic[email]==2.7.0
